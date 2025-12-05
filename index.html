@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LETRUM AGENCY LIMITED - Quotation Dashboard</title>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="dashboard-container">
+
+        <header class="page-header">
+            <div class="brand-accent"></div>
+            <h1>LETRUM AGENCY LIMITED</h1>
+            <p class="subtitle">Collect details for car-hire and service quotations.</p>
+        </header>
+
+        <section class="form-card">
+            <form id="quoteForm">
+
+                <div class="form-group">
+                    <label for="clientName">Client Name</label>
+                    <input type="text" id="clientName" placeholder="e.g. John Doe" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="clientContact">Client Contact</label>
+                    <input type="text" id="clientContact" placeholder="Phone or Email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Service</label>
+                    <input type="text" id="service" placeholder="e.g. Hire of Toyota Axio" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group half">
+                        <label for="driveType">Drive Type</label>
+                        <select id="driveType">
+                            <option value="Self-Drive">Self-Drive</option>
+                            <option value="With Driver">With Driver</option>
+                        </select>
+                    </div>
+                    <div class="form-group half">
+                        <!-- Spacer or Rate could go here, but per requirements linear flow is good. -->
+                        <label for="ratePerDay">Rate per Day</label>
+                        <input type="text" id="ratePerDay" placeholder="e.g. KES 3,500 per day">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="areaOfService">Area of Service</label>
+                    <input type="text" id="areaOfService" placeholder="e.g. Nairobi, Mombasa, Environs" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group third">
+                        <label for="startDate">Start Date</label>
+                        <input type="date" id="startDate" required>
+                    </div>
+                    <div class="form-group third">
+                        <label for="endDate">End Date</label>
+                        <input type="date" id="endDate" required>
+                    </div>
+                    <div class="form-group third">
+                        <label for="totalDuration">Total Duration (Days)</label>
+                        <input type="number" id="totalDuration" placeholder="0" readonly>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">Additional Notes</label>
+                    <textarea id="notes" rows="4" placeholder="Any special requests or details..."></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">Submit to WhatsApp</button>
+                    <a href="#" id="clearForm" class="link-secondary">Clear Form</a>
+                </div>
+
+            </form>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
